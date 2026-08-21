@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#d0b775"/><stop offset="1" stop-color="#f2d4ae"/></linearGradient><filter id="n"><feTurbulence baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .08 0"/></filter></defs>
+<rect width="1200" height="800" fill="url(#s)"/><circle cx="720" cy="170" r="75" fill="#f6dfb4" opacity=".75"/>
+<path d="M0 510 L220 300 390 465 600 260 790 455 970 305 1200 500V800H0Z" fill="#e6e1ce" opacity=".75"/>
+<path d="M0 565 L180 410 360 525 560 355 760 535 930 395 1200 555V800H0Z" fill="#61714f" opacity=".8"/>
+<path d="M0 610 Q220 535 430 625T820 590T1200 610V800H0Z" fill="#61714f"/>
+<g fill="#efe4ca"><rect x="455" y="493" width="190" height="135"/><path d="M430 500l120-90 120 90z"/><rect x="520" y="530" width="42" height="98" fill="#5b6b59"/><rect x="585" y="532" width="30" height="35" fill="#af7c5d"/></g>
+<g fill="#274a3b"><circle cx="130" cy="570" r="65"/><circle cx="230" cy="590" r="90"/><circle cx="1020" cy="575" r="100"/><circle cx="1140" cy="600" r="80"/></g>
+<rect width="1200" height="800" filter="url(#n)" opacity=".5"/><text x="60" y="735" fill="white" opacity=".7" font-family="sans-serif" font-size="20" letter-spacing="8">VINEYARD LIGHT · SAMPLE PHOTO</text></svg>
